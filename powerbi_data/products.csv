@@ -1,0 +1,17 @@
+product_id,name,category,price
+1,Wireless Earbuds,Electronics,2499.0
+2,Smart Watch,Electronics,5999.0
+3,Power Bank,Electronics,1499.0
+4,Bluetooth Speaker,Electronics,2999.0
+5,Cotton T-Shirt,Fashion,599.0
+6,Denim Jeans,Fashion,1799.0
+7,Running Shoes,Fashion,3499.0
+8,Hoodie,Fashion,1999.0
+9,Mixer Grinder,Home,3299.0
+10,Bedsheet Set,Home,1299.0
+11,Water Bottle,Home,449.0
+12,Desk Lamp,Home,899.0
+13,Python Cookbook,Books,699.0
+14,SQL Basics,Books,549.0
+15,Data Science Handbook,Books,899.0
+16,Notebook Pack,Books,249.0
